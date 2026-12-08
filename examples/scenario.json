@@ -1,0 +1,75 @@
+{
+  "name": "healthy-fsdp-unshard",
+  "numel": 8,
+  "param_version": 1,
+  "values": [10, 20, 30, 40, 50, 60, 70, 80],
+  "events": [
+    {
+      "type": "group_init",
+      "at": 1.0,
+      "group_id": "example-fsdp-group",
+      "generation": 0,
+      "layout_version": 0,
+      "param_version": 1,
+      "numel": 8,
+      "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+      "membership_digest": "mc4b9b3cc",
+      "communicator_id": "example-fsdp-group:comm:0"
+    },
+    {
+      "type": "unshard",
+      "at": 2.0,
+      "group_id": "example-fsdp-group",
+      "generation": 0,
+      "layout_version": 0,
+      "param_version": 1,
+      "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+      "communicator_id": "example-fsdp-group:comm:0",
+      "shape": 8,
+      "assembled_checksum": 1969691837,
+      "expected_checksum": 1969691837,
+      "participant_reports": [
+        {
+          "rank": "rank-0",
+          "group_id": "example-fsdp-group",
+          "generation": 0,
+          "layout_version": 0,
+          "param_version": 1,
+          "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+          "membership_digest": "mc4b9b3cc",
+          "communicator_id": "example-fsdp-group:comm:0"
+        },
+        {
+          "rank": "rank-1",
+          "group_id": "example-fsdp-group",
+          "generation": 0,
+          "layout_version": 0,
+          "param_version": 1,
+          "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+          "membership_digest": "mc4b9b3cc",
+          "communicator_id": "example-fsdp-group:comm:0"
+        },
+        {
+          "rank": "rank-2",
+          "group_id": "example-fsdp-group",
+          "generation": 0,
+          "layout_version": 0,
+          "param_version": 1,
+          "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+          "membership_digest": "mc4b9b3cc",
+          "communicator_id": "example-fsdp-group:comm:0"
+        },
+        {
+          "rank": "rank-3",
+          "group_id": "example-fsdp-group",
+          "generation": 0,
+          "layout_version": 0,
+          "param_version": 1,
+          "members": ["rank-0", "rank-1", "rank-2", "rank-3"],
+          "membership_digest": "mc4b9b3cc",
+          "communicator_id": "example-fsdp-group:comm:0"
+        }
+      ]
+    }
+  ]
+}
